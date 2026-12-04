@@ -34,6 +34,13 @@ Deterministic: no randomness, no clock, no network, no environment input.
 The gate below rejects anything outside the competition's 1-240 character
 window or more than one line, so a bad entry fails loudly instead of
 being judged.
+
+Verified locally 2026-12-04 ~22:35 WIB: two runs exit 0, byte-identical
+entry.txt (sha256 2967e0262c3b4934bdf60da31be07a25eb13646e05f22208461fbe31d406992e,
+181 bytes, mode 0644); a 241-character ENTRY in a /tmp copy exits 1 with
+no output written (gate proven, not just written). The entry text is 181
+characters — an earlier draft said 184, corrected here after the runs
+measured it.
 """
 
 import hashlib
